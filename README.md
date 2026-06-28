@@ -1,1 +1,1 @@
-# JavaScript-hibdi
+# JavaScript-hindi
